@@ -190,5 +190,7 @@
 "post-MRVL-2027Q3": true,
 "call-MRVL-2027Q3": true,
 "post-CSIQ-2026Q3": true,
-"post-PATH-2027Q3": true
+"post-PATH-2027Q3": true,
+"call-CSIQ-2026Q3": true,
+"call-PATH-2027Q3": true
 }
